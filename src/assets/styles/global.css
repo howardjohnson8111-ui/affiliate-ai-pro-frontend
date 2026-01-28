@@ -1,0 +1,26 @@
+:root {
+  --bg-color-primary: #0b1220;
+  --bg-color-secondary: #0f1724;
+  --text-color-primary: #e6eef8;
+  --text-color-secondary: #9fb0c8;
+  --accent-color: #4fd1c5;
+  --border-color: rgba(255,255,255,0.06);
+  --transition-speed: 0.35s;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+
+/* Simple utility classes */
+.hidden { display: none !important; }
+
+/* Basic styles for router-view content */
+.content-wrapper { padding: 20px; background: transparent; min-height: 100vh; }
+
+/* Persona-specific tweaks (placeholders) */
+.persona-campaign-manager { --accent-color: #ff8a65; }
+.persona-stock-market-analyst { --accent-color: #34d399; }
+.persona-learning-manager { --accent-color: #60a5fa; }
+.persona-financial-assistant { --accent-color: #f59e0b; }
+.persona-app-customizer { --accent-color: #a78bfa; }
+.persona-language-assistant { --accent-color: #fb7185; }
